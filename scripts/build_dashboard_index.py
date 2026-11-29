@@ -132,6 +132,14 @@ def build():
         validator.validate({k: paper.get(k) for k in schema["properties"]})
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps({"schema_version":1,"papers":list(rows.values())}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # Retain IDs from watches predating the Markdown archive as well as current reports.
+    seen_path = ROOT / "state" / "seen_papers.txt"
+    existing = seen_path.read_text(encoding="utf-8").splitlines() if seen_path.exists() else []
+    seen = {line for line in existing if line.startswith(("arxiv:", "pmid:"))}
+    seen.update(rows)
+    latest = max((p.name[:10] for p in paths), default="")
+    seen_path.parent.mkdir(parents=True, exist_ok=True)
+    seen_path.write_text("\n".join([f"# indexed_through: {latest}", *sorted(seen)]) + "\n", encoding="utf-8")
     print(f"Indexed {len(rows)} unique papers from {len(paths)} reports")
 
 if __name__ == "__main__":

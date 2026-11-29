@@ -1,7 +1,7 @@
 # Canonical configuration for ChatGPT Scheduled Paper Watch.
 # ChatGPT reads this file on every run. The scheduled task may write daily reports to GitHub; this config is read during execution.
 
-version: 5
+version: 6
 repository: drkamoshika/papers
 
 execution:
@@ -67,17 +67,15 @@ summary:
     - For every paper, show the concise quick summary first, then the detailed summary.
 
 deduplication:
-  strategy: scheduled_task_internal_state
-  max_seen_ids: 1500
+  strategy: github_reports_and_index
+  index: state/seen_papers.txt
   canonical_ids:
     arxiv: arxiv_id
     pubmed: pmid
   rules:
-    - Read the seen-ID state embedded in the Scheduled Task prompt.
-    - Exclude already-seen canonical IDs by default.
-    - After a successful run, update only the Scheduled Task's own internal seen-ID state.
-    - Do not write deduplication state to GitHub, Gmail, Notion, or any other external app.
-    - Keep at most max_seen_ids most recent IDs in task state.
+    - The index contains historical seen IDs and IDs from saved daily reports. Its first comment names the latest report date included.
+    - Read the index and the PAPER_IDS blocks of reports newer than that date. On a same-day retry preserve and complete the existing report.
+    - Only the dashboard build refreshes this derived index. The scheduled task writes only the daily report.
 
 output:
   mode: github_markdown_and_chatgpt_digest
@@ -111,10 +109,10 @@ task_instructions: |
 
   1. Treat this YAML file as the source of truth for retrieval, selection, and report format.
   2. Do not use Gmail, Notion, local models, or external LLM APIs. GitHub writes are allowed only for the daily Markdown report.
-  3. Use the Scheduled Task prompt's embedded seen-ID state for duplicate detection.
+  3. Read deduplication.index plus saved reports newer than its watermark for duplicate detection.
   4. Search the web for relevant arXiv and PubMed candidates according to retrieval settings.
   5. Verify every selected paper using its individual arXiv or PubMed/publisher primary page.
-  6. Exclude canonical IDs already present in the task's seen-ID state.
+  6. Exclude canonical IDs already present in the saved history.
   7. Select at most max_papers according to selection.rules.
   8. Generate one complete Japanese Markdown report and save it to GitHub at output.github_report_path with YYYY-MM-DD replaced by the run date in Asia/Tokyo.
   8a. At the beginning of the report, add a `> report_date: YYYY-MM-DD` header with the report date. For each paper, `Publication date` MUST be the original arXiv v1 submission date or exact PubMed electronic/print publication date verified on that paper record; never copy the report date, PubMed indexing date, or most recent arXiv revision date. Mark as 未記載 when unverified.
@@ -124,11 +122,11 @@ task_instructions: |
   12. For each paper use ONLY the canonical fields in docs/PAPER_SCHEMA.md, in exactly that order. Put the reason for interest in Novelty, not an extra Why interesting field. Medical details belong in Methods, Data and results, or Limitations; never introduce extra field names.
   13. For medical AI papers include the configured medical_ai_extra_fields when supported by the source.
   14. End with a PAPER_IDS block containing every selected canonical ID exactly once; all IDs in the block MUST match the paper sections exactly.
-  15. Only after the report is successfully generated, update this Scheduled Task's own seen-ID state by unioning the new IDs and retaining at most deduplication.max_seen_ids most recent IDs.
-  16. After generating the complete report, use GitHub create_file to save it. If the date's report already exists, fetch its SHA and update_file instead. Fetch the saved file and verify its content. Only after successful verification, update internal seen-ID state. If saving fails, report the failure and do not mark new IDs as seen.
+  15. On retry, preserve verified same-day sections. Verify the report date, every canonical section, and the exact PAPER_IDS before and after saving.
+  16. After generating the complete report, use GitHub create_file to save it. If the date's report already exists, fetch its SHA and update_file instead. Fetch the saved file and verify its content. The dashboard job will update the ID index from the saved reports. If saving fails, report the failure and keep the existing report intact.
   17. Return a short ChatGPT digest with the date, number of papers, 2-3 notable topics, and a GitHub link to the saved report. Do not reproduce the full report in chat unless GitHub saving fails.
   18. Do not change any other repository files. The scheduled task may only write the daily Markdown report. The dashboard workflow owns docs/papers.json.
-  19. If web search, primary-source verification, GitHub saving, or internal task-state update fails, report the failure accurately and do not invent success.
+  19. If web search, primary-source verification, GitHub saving, or saved-file verification fails, report the failure accurately and do not invent success.
 
 notes:
   - ChatGPT Scheduled Tasks can send built-in push/email notifications; delivery does not rely on a Gmail write action.

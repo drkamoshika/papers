@@ -39,7 +39,7 @@ jobs:
         run: python scripts/build_dashboard_index.py
       - name: Commit verified Markdown dates, metadata provenance, and JSON
         run: |
-          git add reports/daily/ docs/papers.json docs/publication-dates.json
+          git add reports/daily/ docs/papers.json docs/publication-dates.json state/seen_papers.txt
           if git diff --cached --quiet; then
             echo "Publication metadata and dashboard index unchanged"
             exit 0
