@@ -1432,9 +1432,29 @@
       "source_url": "https://arxiv.org/abs/2611.34935",
       "basis": "arxiv-v1"
     },
+    "arxiv:2611.37486": {
+      "date": "2026-11-27",
+      "source_url": "https://arxiv.org/abs/2611.37486",
+      "basis": "arxiv-v1"
+    },
+    "arxiv:2611.37631": {
+      "date": "2026-11-27",
+      "source_url": "https://arxiv.org/abs/2611.37631",
+      "basis": "arxiv-v1"
+    },
     "arxiv:2611.37730": {
       "date": "2026-11-27",
       "source_url": "https://arxiv.org/abs/2611.37730",
+      "basis": "arxiv-v1"
+    },
+    "arxiv:2611.37741": {
+      "date": "2026-11-27",
+      "source_url": "https://arxiv.org/abs/2611.37741",
+      "basis": "arxiv-v1"
+    },
+    "arxiv:2611.37749": {
+      "date": "2026-11-27",
+      "source_url": "https://arxiv.org/abs/2611.37749",
       "basis": "arxiv-v1"
     },
     "arxiv:2611.37839": {
@@ -1882,6 +1902,11 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43024933/",
       "basis": "pubmed-article-electronic"
     },
+    "pmid:43024943": {
+      "date": "2026-11-13",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43024943/",
+      "basis": "pubmed-article-electronic"
+    },
     "pmid:43028542": {
       "date": "2026-11-06",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43028542/",
@@ -1892,6 +1917,11 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43031444/",
       "basis": "pubmed-article-electronic"
     },
+    "pmid:43032252": {
+      "date": "2026-11-13",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43032252/",
+      "basis": "pubmed-article-electronic"
+    },
     "pmid:43033570": {
       "date": "2026-11-14",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43033570/",
@@ -1900,6 +1930,11 @@
     "pmid:43034186": {
       "date": "2026-11-14",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43034186/",
+      "basis": "pubmed-article-electronic"
+    },
+    "pmid:43034954": {
+      "date": "2026-11-15",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43034954/",
       "basis": "pubmed-article-electronic"
     },
     "pmid:43035777": {
