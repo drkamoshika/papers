@@ -1597,6 +1597,11 @@
       "source_url": "https://arxiv.org/abs/2612.06081",
       "basis": "arxiv-v1"
     },
+    "arxiv:2612.06122": {
+      "date": "2026-12-03",
+      "source_url": "https://arxiv.org/abs/2612.06122",
+      "basis": "arxiv-v1"
+    },
     "arxiv:2612.06178": {
       "date": "2026-12-03",
       "source_url": "https://arxiv.org/abs/2612.06178",
@@ -1615,6 +1620,26 @@
     "arxiv:2612.06239": {
       "date": "2026-12-03",
       "source_url": "https://arxiv.org/abs/2612.06239",
+      "basis": "arxiv-v1"
+    },
+    "arxiv:2612.06243": {
+      "date": "2026-12-03",
+      "source_url": "https://arxiv.org/abs/2612.06243",
+      "basis": "arxiv-v1"
+    },
+    "arxiv:2612.06258": {
+      "date": "2026-12-03",
+      "source_url": "https://arxiv.org/abs/2612.06258",
+      "basis": "arxiv-v1"
+    },
+    "arxiv:2612.06276": {
+      "date": "2026-12-03",
+      "source_url": "https://arxiv.org/abs/2612.06276",
+      "basis": "arxiv-v1"
+    },
+    "arxiv:2612.06319": {
+      "date": "2026-12-03",
+      "source_url": "https://arxiv.org/abs/2612.06319",
       "basis": "arxiv-v1"
     },
     "pmid:39888668": {
@@ -1707,6 +1732,11 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/42331228/",
       "basis": "pubmed-article-electronic"
     },
+    "pmid:42349900": {
+      "date": "2026-06-25",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42349900/",
+      "basis": "pubmed-article-electronic"
+    },
     "pmid:42362867": {
       "date": "2026-06-26",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/42362867/",
@@ -1715,6 +1745,11 @@
     "pmid:42373953": {
       "date": "2026-06-29",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/42373953/",
+      "basis": "pubmed-article-electronic"
+    },
+    "pmid:42386353": {
+      "date": "2026-07-01",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42386353/",
       "basis": "pubmed-article-electronic"
     },
     "pmid:42430567": {
