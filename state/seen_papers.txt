@@ -1,4 +1,4 @@
-# indexed_through: 2026-12-10
+# indexed_through: 2026-12-11
 arxiv:2205.15317
 arxiv:2306.09316
 arxiv:2309.06180
@@ -780,6 +780,9 @@ arxiv:2612.13589
 arxiv:2612.13610
 arxiv:2612.13650
 arxiv:2612.13673
+arxiv:2612.15377
+arxiv:2612.15411
+arxiv:2612.15417
 pmid:39888668
 pmid:40332936
 pmid:40484925
