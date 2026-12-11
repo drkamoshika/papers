@@ -1847,6 +1847,16 @@
       "source_url": "https://arxiv.org/abs/2612.15491",
       "basis": "arxiv-v1"
     },
+    "arxiv:2612.16834": {
+      "date": "2026-12-10",
+      "source_url": "https://arxiv.org/abs/2612.16834",
+      "basis": "arxiv-v1"
+    },
+    "arxiv:2612.16952": {
+      "date": "2026-12-10",
+      "source_url": "https://arxiv.org/abs/2612.16952",
+      "basis": "arxiv-v1"
+    },
     "arxiv:2612.16959": {
       "date": "2026-12-10",
       "source_url": "https://arxiv.org/abs/2612.16959",
@@ -1857,9 +1867,24 @@
       "source_url": "https://arxiv.org/abs/2612.17188",
       "basis": "arxiv-v1"
     },
+    "arxiv:2612.17247": {
+      "date": "2026-12-10",
+      "source_url": "https://arxiv.org/abs/2612.17247",
+      "basis": "arxiv-v1"
+    },
+    "arxiv:2612.17256": {
+      "date": "2026-12-10",
+      "source_url": "https://arxiv.org/abs/2612.17256",
+      "basis": "arxiv-v1"
+    },
     "arxiv:2612.17303": {
       "date": "2026-12-10",
       "source_url": "https://arxiv.org/abs/2612.17303",
+      "basis": "arxiv-v1"
+    },
+    "arxiv:2612.17319": {
+      "date": "2026-12-10",
+      "source_url": "https://arxiv.org/abs/2612.17319",
       "basis": "arxiv-v1"
     },
     "pmid:39888668": {
@@ -2222,6 +2247,11 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/42874486/",
       "basis": "pubmed-article-electronic"
     },
+    "pmid:42893265": {
+      "date": "2026-10-08",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42893265/",
+      "basis": "pubmed-article-electronic"
+    },
     "pmid:42907379": {
       "date": "2026-10-20",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/42907379/",
@@ -2495,6 +2525,11 @@
     "pmid:43101776": {
       "date": "2026-11-22",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43101776/",
+      "basis": "pubmed-article-electronic"
+    },
+    "pmid:43117422": {
+      "date": "2026-12-01",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43117422/",
       "basis": "pubmed-article-electronic"
     },
     "pmid:43139270": {
