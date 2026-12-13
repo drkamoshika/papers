@@ -1847,9 +1847,24 @@
       "source_url": "https://arxiv.org/abs/2612.15491",
       "basis": "arxiv-v1"
     },
+    "arxiv:2612.16362": {
+      "date": "2026-12-10",
+      "source_url": "https://arxiv.org/abs/2612.16362",
+      "basis": "arxiv-v1"
+    },
     "arxiv:2612.16521": {
       "date": "2026-12-10",
       "source_url": "https://arxiv.org/abs/2612.16521",
+      "basis": "arxiv-v1"
+    },
+    "arxiv:2612.16573": {
+      "date": "2026-12-10",
+      "source_url": "https://arxiv.org/abs/2612.16573",
+      "basis": "arxiv-v1"
+    },
+    "arxiv:2612.16676": {
+      "date": "2026-12-10",
+      "source_url": "https://arxiv.org/abs/2612.16676",
       "basis": "arxiv-v1"
     },
     "arxiv:2612.16689": {
@@ -1857,9 +1872,19 @@
       "source_url": "https://arxiv.org/abs/2612.16689",
       "basis": "arxiv-v1"
     },
+    "arxiv:2612.16715": {
+      "date": "2026-12-10",
+      "source_url": "https://arxiv.org/abs/2612.16715",
+      "basis": "arxiv-v1"
+    },
     "arxiv:2612.16742": {
       "date": "2026-12-10",
       "source_url": "https://arxiv.org/abs/2612.16742",
+      "basis": "arxiv-v1"
+    },
+    "arxiv:2612.16743": {
+      "date": "2026-12-10",
+      "source_url": "https://arxiv.org/abs/2612.16743",
       "basis": "arxiv-v1"
     },
     "arxiv:2612.16776": {
@@ -2000,6 +2025,11 @@
     "pmid:42214316": {
       "date": "2026-05-12",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/42214316/",
+      "basis": "pubmed-article-electronic"
+    },
+    "pmid:42282149": {
+      "date": "2026-06-04",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42282149/",
       "basis": "pubmed-article-electronic"
     },
     "pmid:42286322": {
@@ -2595,6 +2625,11 @@
     "pmid:43117422": {
       "date": "2026-12-01",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43117422/",
+      "basis": "pubmed-article-electronic"
+    },
+    "pmid:43120424": {
+      "date": "2026-09-11",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43120424/",
       "basis": "pubmed-article-electronic"
     },
     "pmid:43139270": {
