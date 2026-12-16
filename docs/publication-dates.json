@@ -2027,6 +2027,16 @@
       "source_url": "https://arxiv.org/abs/2612.22952",
       "basis": "arxiv-v1"
     },
+    "arxiv:2612.24876": {
+      "date": "2026-12-15",
+      "source_url": "https://arxiv.org/abs/2612.24876",
+      "basis": "arxiv-v1"
+    },
+    "arxiv:2612.25097": {
+      "date": "2026-12-11",
+      "source_url": "https://arxiv.org/abs/2612.25097",
+      "basis": "arxiv-v1"
+    },
     "pmid:39888668": {
       "date": "2025-01-31",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/39888668/",
@@ -2740,6 +2750,11 @@
     "pmid:43163603": {
       "date": "2026-11-26",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43163603/",
+      "basis": "pubmed-article-electronic"
+    },
+    "pmid:43171573": {
+      "date": "2026-12-11",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43171573/",
       "basis": "pubmed-article-electronic"
     }
   },
