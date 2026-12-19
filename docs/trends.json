@@ -1,32 +1,38 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-22",
-  "current_week": "2026-W47",
+  "updated_at": "2026-12-20",
+  "current_week": "2026-W51",
   "stats": {
     "daily_reports": 7,
-    "weekly_papers": 52,
-    "primary_rechecked_this_run": 2,
-    "scope_note": "2026-11-16〜22の日次7件。遡及採用を含む。"
+    "weekly_papers": 70,
+    "primary_rechecked_this_run": 4,
+    "scope_note": "2026-12-14〜2026-12-20 延べ70件、重点4件"
   },
-  "summary": "研究領域マップと動向レビューを統合。7テーマの長期的到達点を維持しつつ、形式保証と意味保証の差、臨床行動と患者転帰の差、エージェントの証拠保持を今週の比較軸として更新。",
+  "summary": "W47の「根拠が残るか」を、時点別の網羅性と無変更再生の二つに分けた。今週の進展は主に評価設計で、生成能力全般の向上ではない。",
   "cross_cutting": [
     {
-      "title": "形式保証と意味保証",
-      "summary": "有限オートマトンによる構造適合と数値・意味整合性は異なる。",
-      "url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W47.md"
+      "title": "診断の正解と判断過程",
+      "summary": "ClinTRACE [1] は後付けの説明ではなく、次の所見が公開される前の専門家討議を時点別に分割した。公開1,464症例の84,044推論単位と非公開184例を用意し、11モデルを比較。首位の診断上位5候補への正解包含率76.7%に対し、推論の網羅性は33.3%。分母が違うので差を誤診率とは読めない。専門家との一致も患者利益の代替ではない。",
+      "url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W51.md"
     },
     {
-      "title": "予測から臨床転帰へ",
-      "summary": "処方増加と患者転帰改善は別のエンドポイント。",
-      "url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W47.md"
+      "title": "説明を変える前に再現性を測る",
+      "summary": "CRISP [2] は文体と長さを近づけた言い換えと意味変更を対照化した。15モデル×9課題、回答128トークンでは135組中30組が元の推論を戻しても回答を再現できず、別の26組は意味変更の有効性を満たさなかった。4,096トークンで再試験した22組は全て再現基準を通過。全失敗例への一般化はできない。[1] が専門家との対応を問うのに対し、こちらはモデルがその説明に依存したかを測れる条件を問う。",
+      "url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W51.md"
     },
     {
-      "title": "情報保持と人間協働",
-      "summary": "取得した証拠が最終判断まで残るかを評価する。",
-      "url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W47.md"
+      "title": "弱い情報源を足す場合と置き換える場合",
+      "summary": "韓国の後ろ向きマッチド症例対照研究 [3] は2,803人を解析。看護記録等のBERTとXGBoostを積み重ね、投薬モデルを予測のエントロピーに応じて融合した。内部テスト180人（転倒90人）で投薬単独AUC 0.659、統合前0.849、統合後0.860（95% CI 0.800–0.914）。差の有意性は不明。一方、実験痛研究 [4] は40人で単試行脳波の時間周波数特徴から痛みを学習し、別の51人と元の25人の別日に検証。ランダムフォレストの外部MAEは順に21.29、18.90。LSTMともに訓練平均を超えなかった。補助情報としての増分と、本人の回答を代替する能力には別の対照が必要だ。",
+      "url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W51.md"
     }
   ],
   "weeks": [
+    {
+      "week": "2026-W51",
+      "url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W51.md",
+      "period": "2026-12-14〜2026-12-20",
+      "summary": "W47の「根拠が残るか」を、時点別の網羅性と無変更再生の二つに分けた。今週の進展は主に評価設計で、生成能力全般の向上ではない。"
+    },
     {
       "week": "2026-W47",
       "url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W47.md",
@@ -38,13 +44,18 @@
     {
       "key": "language",
       "title": "言語モデル",
-      "summary": "事前学習・指示調整・推論時探索から形式制約・実行検証へ。計算効率と意味的信頼性は別軸。",
-      "update": "拡散型LLMの有限オートマトン制約はBFCL-LiveのDream-7Bサンプリング正解率22.3%→69.0%（原著要旨）。",
-      "boundary": "構文妥当率100%でも意味的誤りが残り、臨床やイベント列への一般化は未実証。",
-      "gap": "同一予算で文法マスク、外部数値スコア、時間制約付き探索を比較する。",
-      "updated_at": "2026-11-22",
-      "weekly_url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W47.md",
+      "summary": "事前学習・指示調整・推論時探索から形式制約・実行検証へ。計算効率と意味的信頼性は別軸。 推論文の評価では、説明を与え直す操作自体が回答を変えうる。",
+      "update": "CRISPでは128トークンで135組中30組が無変更再生に失敗。",
+      "boundary": "回答の変化だけで意味への依存は判定できない。",
+      "gap": "予算別に無変更・言い換え・意味変更を比較する。",
+      "updated_at": "2026-12-20",
+      "weekly_url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W51.md",
       "refs": [
+        {
+          "id": "arXiv:2612.29399",
+          "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+          "url": "https://arxiv.org/abs/2612.29399"
+        },
         {
           "id": "arxiv:2607.07026",
           "title": "Constrained Decoding for Diffusion Language Models via Efficient Inference over Finite Automata",
@@ -55,13 +66,18 @@
     {
       "key": "agents",
       "title": "エージェント",
-      "summary": "RAG・ツール利用・分業・メモリが進む一方、証拠の受渡しで情報欠落が起こる。",
-      "update": "矛盾証拠の取得50.2%→68.7%でも検出16.2%→13.2%と報告。",
-      "boundary": "制御された文書レビュー課題での結果であり、全分業タスクへの一般化はできない。",
-      "gap": "証拠保持率と最終整合性を単独・共有メモリ・構造化委譲で比較。",
-      "updated_at": "2026-11-22",
-      "weekly_url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W47.md",
+      "summary": "RAG・ツール利用・分業・メモリが進む一方、証拠の受渡しで情報欠落が起こる。 検索した証拠を次の判断に反映するには、仮説の追加と撤回を追う必要がある。",
+      "update": "ClinTRACEは専門家の仮説更新と行動計画を別課題にした。",
+      "boundary": "専門家の行動案と実際の治療効果は異なる。",
+      "gap": "同一証拠を固定し検索履歴の有無で誤った仮説の撤回率を測る。",
+      "updated_at": "2026-12-20",
+      "weekly_url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W51.md",
       "refs": [
+        {
+          "id": "arXiv:2612.29148",
+          "title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
+          "url": "https://arxiv.org/abs/2612.29148"
+        },
         {
           "id": "arxiv:2611.22245",
           "title": "Multi-Agent Memory Inconsistency",
@@ -72,13 +88,18 @@
     {
       "key": "trust",
       "title": "評価・安全性",
-      "summary": "最終正答率から過程の情報保持、校正、形式保証と意味保証の分離へ評価が拡張。",
-      "update": "小規模LLMの構造化生成で形式妥当率100%でも意味的失敗が残る（日次abstract）。",
-      "boundary": "有限オートマトンは連続数値・因果・患者安全性を保証しない。",
-      "gap": "保証範囲を形式・数値・時間・意味で分けて測定。",
-      "updated_at": "2026-11-22",
-      "weekly_url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W47.md",
+      "summary": "最終正答率から過程の情報保持、校正、形式保証と意味保証の分離へ評価が拡張。 介入評価には元回答の再現と操作の有効性の両方が要る。",
+      "update": "CRISPでは再試験22組全てが回答上限を4096にすると再現基準を通過。",
+      "boundary": "再現しても改変が答えの意味を変えた保証はない。",
+      "gap": "基準不合格率と合格群の効果を併記する。",
+      "updated_at": "2026-12-20",
+      "weekly_url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W51.md",
       "refs": [
+        {
+          "id": "arXiv:2612.29399",
+          "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+          "url": "https://arxiv.org/abs/2612.29399"
+        },
         {
           "id": "arxiv:2609.23742",
           "title": "Constrained Decoding Eliminates Structural Failures in Small LLMs",
@@ -89,13 +110,18 @@
     {
       "key": "medical",
       "title": "医療AI",
-      "summary": "モデル精度、外部検証、臨床行動、患者転帰は異なる証拠階層。",
-      "update": "台湾2病院のAI-ECGクラスターRCTで抗凝固薬処方23.3%対12.0%、HR1.85（原著要旨）。",
-      "boundary": "脳卒中・死亡に有意差はなく、処方増加が長期患者利益を証明しない。",
-      "gap": "提示→採用→治療→転帰を段階別に測り、施設外検証を実施。",
-      "updated_at": "2026-11-22",
-      "weekly_url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W47.md",
+      "summary": "モデル精度、外部検証、臨床行動、患者転帰は異なる証拠階層。 症例対照標本の識別と病棟の絶対リスクは別問題だ。",
+      "update": "転倒90例と対照90例で投薬情報の融合後AUCは0.849から0.860。",
+      "boundary": "実際の発生率での校正や予防効果は未確立。",
+      "gap": "別病院の連続入院例で再校正前後のBrier差を測る。",
+      "updated_at": "2026-12-20",
+      "weekly_url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W51.md",
       "refs": [
+        {
+          "id": "PMID:43131530",
+          "title": "Development and Internal Validation of a Multimodal Natural Language Processing Model for Inpatient Fall Risk Prediction Using Korean Nursing Notes and Medication Data: Retrospective Matched Case-Control Study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43131530/"
+        },
         {
           "id": "pmid:40611485",
           "title": "AI-ECG Atrial Fibrillation Pragmatic Randomized Trial",
@@ -106,13 +132,18 @@
     {
       "key": "structured",
       "title": "表形式・時系列・因果",
-      "summary": "予測誤差の低減と機構の識別可能性は異なる。観測設計・校正・分布外検証が鍵。",
-      "update": "今週は直接の大きな更新なし。微生物群集の条件組合せによる識別可能性を既存見解として維持。",
-      "boundary": "制御実験の結果を一般の時系列予測や因果推論へそのまま移せない。",
-      "gap": "観測条件を変えた識別可能性と予測校正を分けて評価。",
-      "updated_at": "2026-11-22",
-      "weekly_url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W47.md",
+      "summary": "予測誤差の低減と機構の識別可能性は異なる。観測設計・校正・分布外検証が鍵。 情報の追加と融合方式の変更を分離する。",
+      "update": "投薬単独AUC 0.659でも適応融合の点推定は既存モデルを0.011上回った。",
+      "boundary": "単純平均に対する方式固有の利得とは限らない。",
+      "gap": "同一患者で固定重みと適応重みを比較し患者単位で差の区間を求める。",
+      "updated_at": "2026-12-20",
+      "weekly_url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W51.md",
       "refs": [
+        {
+          "id": "PMID:43131530",
+          "title": "Development and Internal Validation of a Multimodal Natural Language Processing Model for Inpatient Fall Risk Prediction Using Korean Nursing Notes and Medication Data: Retrospective Matched Case-Control Study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43131530/"
+        },
         {
           "id": "pmid:42869071",
           "title": "Learning the mechanism of collective microbial function via random community-media pairing",
@@ -123,13 +154,18 @@
     {
       "key": "events",
       "title": "次イベント予測",
-      "summary": "点過程・待ち時間・系列生成の目的を区別し、長期生成の数値的・時間的整合性が未解決。",
-      "update": "直接の点過程の大きな更新なし。制約生成の研究を隣接知見として追加。",
-      "boundary": "文法制約の改善はハザード確率やイベント発生時刻の校正を保証しない。",
-      "gap": "ハザード予測を条件に、API候補選択とlogits制約の実装条件・精度を比較。",
-      "updated_at": "2026-11-22",
-      "weekly_url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W47.md",
+      "summary": "点過程・待ち時間・系列生成の目的を区別し、長期生成の数値的・時間的整合性が未解決。 同じ転帰に至る経路は複数あり、終点だけでは経路を特定できない。",
+      "update": "ClinTRACEの上位5診断正解率76.7%と推論網羅性33.3%は異なる評価対象を示す。",
+      "boundary": "推論記録は将来の実イベントではない。生成精度の直接証拠には大きな更新なし。",
+      "gap": "予測リスクを揃えた他者と本人の履歴で時点別イベント確率を比較する。",
+      "updated_at": "2026-12-20",
+      "weekly_url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W51.md",
       "refs": [
+        {
+          "id": "arXiv:2612.29148",
+          "title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
+          "url": "https://arxiv.org/abs/2612.29148"
+        },
         {
           "id": "arxiv:2610.19021",
           "title": "Can LLMs Access their World Knowledge for Event Prediction?",
@@ -140,13 +176,18 @@
     {
       "key": "neuroscience",
       "title": "神経科学",
-      "summary": "回路構造、神経活動、行動の関連づけには解像度・介入・個体差の課題が残る。",
-      "update": "今週の直接的な大きな更新なし。",
-      "boundary": "構造相関だけでは因果的な機構は同定できない。",
-      "gap": "接続・活動・行動を同時観測し介入で検証。",
-      "updated_at": "2026-11-22",
-      "weekly_url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W47.md",
+      "summary": "回路構造、神経活動、行動の関連づけには解像度・介入・個体差の課題が残る。 痛みの二値識別と連続量の復元では必要な情報が異なる。",
+      "update": "別人51人で森林モデルのMAEは21.29。森林もLSTMも訓練平均を上回らなかった。",
+      "boundary": "圧刺激の結果は慢性痛全般の限界ではない。",
+      "gap": "本人の過去平均を対照に別日で脳波追加の誤差差を測る。",
+      "updated_at": "2026-12-20",
+      "weekly_url": "https://github.com/drkamoshika/papers/blob/main/reports/weekly/2026-W51.md",
       "refs": [
+        {
+          "id": "PMID:42600964",
+          "title": "External validation of EEG-based machine learning models for continuous pain prediction.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42600964/"
+        },
         {
           "id": "pmid:39358519",
           "title": "A Drosophila computational brain model reveals sensorimotor processing",
