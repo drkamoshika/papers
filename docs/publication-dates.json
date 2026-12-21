@@ -2995,7 +2995,11 @@
   },
   "unresolved": {
     "pmid:42954875": "No exact online publication date in PubMed page metadata",
+    "pmid:42986174": "No exact online publication date in PubMed page metadata",
     "pmid:42992946": "No exact online publication date in PubMed page metadata",
-    "pmid:43006187": "No exact online publication date in PubMed page metadata"
+    "pmid:43006187": "No exact online publication date in PubMed page metadata",
+    "pmid:43118171": "No exact online publication date in PubMed page metadata",
+    "pmid:43175552": "No exact online publication date in PubMed page metadata",
+    "pubmed-batch": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42954875%2C42986174%2C42992946%2C43006187%2C43118171%2C43175552&retmode=xml&tool=paper_watch_publication_dates: HTTP Error 400: Bad Request"
   }
 }
