@@ -2772,6 +2772,11 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43002790/",
       "basis": "pubmed-article-electronic"
     },
+    "pmid:43013760": {
+      "date": "2026-11-11",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43013760/",
+      "basis": "pubmed-article-electronic"
+    },
     "pmid:43014593": {
       "date": "2026-11-11",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43014593/",
@@ -3040,6 +3045,16 @@
     "pmid:43177128": {
       "date": "2026-11-29",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43177128/",
+      "basis": "pubmed-article-electronic"
+    },
+    "pmid:43210974": {
+      "date": "2026-12-18",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43210974/",
+      "basis": "pubmed-article-electronic"
+    },
+    "pmid:43211435": {
+      "date": "2026-12-16",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43211435/",
       "basis": "pubmed-article-electronic"
     }
   },
