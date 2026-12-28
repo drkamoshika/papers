@@ -2457,6 +2457,11 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/42008829/",
       "basis": "pubmed-article-electronic"
     },
+    "pmid:42035932": {
+      "date": "2026-04-24",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42035932/",
+      "basis": "pubmed-article-electronic"
+    },
     "pmid:42066927": {
       "date": "2026-04-29",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/42066927/",
@@ -2790,6 +2795,11 @@
     "pmid:42761253": {
       "date": "2026-09-11",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/42761253/",
+      "basis": "pubmed-article-electronic"
+    },
+    "pmid:42767372": {
+      "date": "2026-09-21",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42767372/",
       "basis": "pubmed-article-electronic"
     },
     "pmid:42784704": {
@@ -3322,6 +3332,11 @@
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43184891/",
       "basis": "pubmed-article-electronic"
     },
+    "pmid:43189269": {
+      "date": "2026-11-30",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43189269/",
+      "basis": "pubmed-article-electronic"
+    },
     "pmid:43193575": {
       "date": "2026-12-15",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43193575/",
@@ -3346,6 +3361,7 @@
   "unresolved": {
     "pmid:42954875": "No exact online publication date in PubMed page metadata",
     "pmid:42992946": "No exact online publication date in PubMed page metadata",
-    "pmid:43006187": "No exact online publication date in PubMed page metadata"
+    "pmid:43006187": "No exact online publication date in PubMed page metadata",
+    "pmid:43161222": "No exact online publication date in PubMed page metadata"
   }
 }
